@@ -1,0 +1,8 @@
+{
+  "name": "ninja-turtle-pet",
+  "version": "1.0.0",
+  "description": "A ninja turtle that lives on your desktop",
+  "main": "main.js",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^33.0.0" }
+}
